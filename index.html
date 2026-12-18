@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chethan B — Computer Science Engineering student building practical software, AI and data-structure projects.">
+  <meta name="theme-color" content="#10112b">
+  <title>Chethan B | Computer Science Engineering</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f7f7ff;
+      --muted: #c5c7df;
+      --soft: #a8add0;
+      --panel: rgba(20, 22, 54, .76);
+      --panel-strong: rgba(26, 29, 69, .9);
+      --accent: #a99bff;
+      --accent-2: #6fe0d1;
+      --max: 980px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(110, 82, 255, .34), transparent 36%),
+        radial-gradient(ellipse at 88% 28%, rgba(25, 193, 180, .20), transparent 34%),
+        linear-gradient(135deg, #0d1028 0%, #17143b 48%, #102b3d 100%);
+      background-attachment: fixed;
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: #d6d0ff; text-underline-offset: 4px; }
+    a:hover { color: #fff; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 26px 0 16px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { font-weight: 750; letter-spacing: .02em; color: #fff; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .92rem; }
+    nav a:hover { color: #fff; }
+    .hero { padding: 76px 0 58px; }
+    h1 { max-width: 760px; margin: 0; font-size: clamp(2.7rem, 7vw, 5.3rem); line-height: 1.02; letter-spacing: -.055em; }
+    .gradient-text {
+      background: linear-gradient(100deg, #c7baff 8%, #83e8dc 88%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .role { margin: 22px 0 0; color: #e0e1f4; font-size: clamp(1.1rem, 2.4vw, 1.4rem); font-weight: 550; }
+    .summary { max-width: 760px; margin: 18px 0 0; color: var(--muted); font-size: 1.06rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 10px 18px; border-radius: 999px;
+      background: linear-gradient(105deg, #a99bff, #6fe0d1); color: #10132c;
+      font-weight: 750; text-decoration: none; border: 0; cursor: pointer;
+    }
+    .button.secondary { background: rgba(255,255,255,.09); color: #f7f7ff; }
+    section { padding: 28px 0; scroll-margin-top: 24px; }
+    .section-card {
+      background: var(--panel);
+      border-radius: 24px;
+      padding: clamp(22px, 4vw, 34px);
+      box-shadow: 0 18px 55px rgba(0,0,0,.16);
+      backdrop-filter: blur(12px);
+    }
+    h2 { margin: 0 0 20px; font-size: clamp(1.45rem, 3vw, 1.9rem); letter-spacing: -.025em; }
+    h3 { margin: 0 0 6px; font-size: 1.12rem; }
+    p { margin: 8px 0; }
+    .muted { color: var(--muted); }
+    .soft { color: var(--soft); }
+    .item + .item { margin-top: 26px; }
+    .meta { color: var(--soft); font-size: .94rem; }
+    ul { margin: 10px 0 0; padding-left: 21px; color: var(--muted); }
+    li { padding-left: 4px; margin: 5px 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+    .tag {
+      display: inline-flex; padding: 7px 12px; border-radius: 999px;
+      background: rgba(255,255,255,.09); color: #e9e7ff; font-size: .9rem;
+    }
+    .highlight { color: #a9f2e6; font-weight: 750; }
+    .contact { display: flex; flex-wrap: wrap; gap: 16px 24px; }
+    footer { padding: 34px 0 46px; color: var(--soft); font-size: .9rem; }
+    @media (max-width: 640px) {
+      .topbar { align-items: flex-start; flex-direction: column; }
+      nav { gap: 12px 16px; }
+      .hero { padding-top: 52px; }
+      .wrap { width: min(var(--max), calc(100% - 28px)); }
+    }
+    @media print {
+      :root { color-scheme: light; --ink: #111; --muted: #333; --soft: #444; }
+      body { background: #fff !important; color: #111; font: 10.5pt/1.45 Arial, sans-serif; }
+      .wrap { width: 100%; }
+      header, .actions, footer { display: none !important; }
+      .hero { padding: 0 0 18px; }
+      h1 { font-size: 27pt; color: #111; }
+      .gradient-text { color: #111; background: none; }
+      .role, .summary, .muted, .soft, ul { color: #222; }
+      section { padding: 10px 0; break-inside: avoid; }
+      .section-card { background: #fff; box-shadow: none; padding: 0; border-radius: 0; }
+      .tag { background: #eee; color: #111; }
+      a { color: #111; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top">CHETHAN B</a>
+      <nav aria-label="Main navigation">
+        <a href="#profile">Profile</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <div class="hero">
+      <h1>Chethan B<br><span class="gradient-text">Building with curiosity.</span></h1>
+      <p class="role">Computer Science Engineering Student · BGS College of Engineering and Technology</p>
+      <p class="summary">
+        Computer Science Engineering student focused on learning through practical projects.
+        Contributed to an AI-powered agriculture platform recognized at a college ideathon,
+        built a C-based student record management project using singly linked lists, and
+        submitted a project to NASA Space Apps Challenge 2026.
+      </p>
+      <div class="actions">
+        <a class="button" href="https://www.linkedin.com/in/chethan-b-33710b397" target="_blank" rel="noopener noreferrer">View LinkedIn</a>
+        <button class="button secondary" type="button" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+    </div>
+
+    <section id="profile">
+      <div class="section-card">
+        <h2>Professional Profile</h2>
+        <p class="muted">
+          I am pursuing a Bachelor of Engineering in Computer Science and Engineering at
+          BGS College of Engineering and Technology. I enjoy exploring how software,
+          data structures and artificial intelligence can address practical problems.
+          My project work has included agricultural decision support, student record
+          management and a space-science challenge submission.
+        </p>
+        <p class="muted">
+          I value collaborative problem-solving, research, continuous learning and turning
+          concepts from coursework into working project experiences.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-card">
+        <h2>Projects & Achievements</h2>
+
+        <article class="item">
+          <h3>Bhoomitra AI — AI-Powered Agricultural Platform</h3>
+          <p class="meta">BGS College of Engineering and Technology Ideathon · Third Place</p>
+          <p class="muted">
+            Team project focused on making agricultural information and decision support
+            more accessible to farmers.
+          </p>
+          <ul>
+            <li>Contributed to project development, research, AI features, the crop recommendation system and overall integration.</li>
+            <li>Explored NPK-based crop recommendations alongside soil and weather analysis.</li>
+            <li>Included farmer-focused information such as PM-KISAN schemes, APMC market prices and AI farming assistance.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <h3>Student Record Management System</h3>
+          <p class="meta">Data Structures and Applications · C Programming</p>
+          <p class="muted">
+            Built a learning project using singly linked lists to demonstrate student
+            record workflows and core data-structure operations.
+          </p>
+          <ul>
+            <li>Designed student dashboard concepts for student details, USN verification, attendance and documents.</li>
+            <li>Developed admin dashboard functions to add, edit, search and manage student records.</li>
+            <li>Created a linked-list visualization lab covering insertion, deletion, traversal, HEAD, pointers and NULL operations.</li>
+            <li>Included semester-wise and department-wise student statistics.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <h3>ORBITERA</h3>
+          <p class="meta">NASA Space Apps Challenge 2026 · Project submission</p>
+          <p class="muted">
+            Submitted a project named ORBITERA to the NASA Space Apps Challenge 2026.
+            The experience involved exploring real-world challenges, developing ideas
+            and applying technology to space and Earth science.
+          </p>
+        </article>
+
+        <article class="item">
+          <h3>NASA Space Apps Challenge 2025</h3>
+          <p class="meta">Participation</p>
+          <p class="muted">
+            Participated in the NASA Space Apps Challenge 2025 and received a participation
+            certificate.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="section-card">
+        <h2>Education</h2>
+        <article class="item">
+          <h3>BGS College of Engineering and Technology</h3>
+          <p class="muted">Bachelor of Engineering (B.E.), Computer Science and Engineering</p>
+          <p class="meta">September 2025 – October 2029 (expected)</p>
+        </article>
+        <article class="item">
+          <h3>Mangalore Independent Pre University College</h3>
+          <p class="muted">Pre-University Board · PCMB</p>
+          <p class="meta">June 2023 – May 2025 · <span class="highlight">82.16%</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-card">
+        <h2>Skills & Technical Learning</h2>
+        <p class="muted">Topics and tools reflected in the projects, coursework and learning credentials shared on LinkedIn.</p>
+        <div class="tags" aria-label="Skills">
+          <span class="tag">C Programming</span>
+          <span class="tag">Python Fundamentals</span>
+          <span class="tag">Singly Linked Lists</span>
+          <span class="tag">Data Structures</span>
+          <span class="tag">Artificial Intelligence</span>
+          <span class="tag">Generative AI</span>
+          <span class="tag">Unix</span>
+          <span class="tag">Digital Electronics</span>
+          <span class="tag">Project Management</span>
+          <span class="tag">Engineering</span>
+          <span class="tag">Research</span>
+          <span class="tag">Team Collaboration</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="section-card">
+        <h2>Certifications & Learning</h2>
+        <ul>
+          <li>Introduction to Unix — Infosys Springboard (completed October 29, 2026).</li>
+          <li>Programming in Python — Infosys Springboard.</li>
+          <li>Introduction to Artificial Intelligence — Infosys Springboard.</li>
+          <li>Generative AI — certification shared on LinkedIn.</li>
+          <li>Digital Electronics — Infosys certification.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-card">
+        <h2>Contact & Profiles</h2>
+        <div class="contact">
+          <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/chethan-b-33710b397" target="_blank" rel="noopener noreferrer">linkedin.com/in/chethan-b-33710b397</a></span>
+        </div>
+        <p class="meta">Email address, GitHub profile and phone number were not present in the supplied profile export, so they have not been guessed.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year">2026</span> Chethan B. Built as a semantic, responsive HTML resume.</div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
